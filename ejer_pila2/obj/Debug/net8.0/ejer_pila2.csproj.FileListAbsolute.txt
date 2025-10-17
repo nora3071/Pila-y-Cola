@@ -1,0 +1,14 @@
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\bin\Debug\net8.0\ejer_pila2.exe
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\bin\Debug\net8.0\ejer_pila2.deps.json
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\bin\Debug\net8.0\ejer_pila2.runtimeconfig.json
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\bin\Debug\net8.0\ejer_pila2.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\bin\Debug\net8.0\ejer_pila2.pdb
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.AssemblyInfoInputs.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.AssemblyInfo.cs
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.csproj.CoreCompileInputs.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\refint\ejer_pila2.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.pdb
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ejer_pila2.genruntimeconfig.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_pila2\obj\Debug\net8.0\ref\ejer_pila2.dll

@@ -1,0 +1,14 @@
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\bin\Debug\net8.0\ejer_cola6.exe
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\bin\Debug\net8.0\ejer_cola6.deps.json
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\bin\Debug\net8.0\ejer_cola6.runtimeconfig.json
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\bin\Debug\net8.0\ejer_cola6.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\bin\Debug\net8.0\ejer_cola6.pdb
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.AssemblyInfoInputs.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.AssemblyInfo.cs
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.csproj.CoreCompileInputs.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\refint\ejer_cola6.dll
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.pdb
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ejer_cola6.genruntimeconfig.cache
+C:\Users\varga\OneDrive\Escritorio\uam_c#3\ejer_cola6\obj\Debug\net8.0\ref\ejer_cola6.dll
